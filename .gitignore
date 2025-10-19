@@ -1,0 +1,16 @@
+# Python-generated files
+__pycache__/
+*.py[oc]
+build/
+dist/
+wheels/
+*.egg-info
+.env
+data/
+faiss_store/
+who/
+bm25_cache.pkl
+
+
+# Virtual environments
+.venv
