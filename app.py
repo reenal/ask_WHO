@@ -17,6 +17,6 @@ if __name__ == "__main__":
     
     
     rag_search = RAGSearch()
-    query = "tell tell me WHO HIV prevention and testing strategies guidelines"
+    query = "tell me WHO HIV prevention and testing strategies guidelines"
     summary = rag_search.search_and_summarize(query, top_k=3)
     print("Summary:", summary)
